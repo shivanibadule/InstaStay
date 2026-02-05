@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Background color (change if needed) -->
+    <solid android:color="@android:color/white" />
+
+    <!-- Apply rounded corners only to the top -->
+    <corners android:topLeftRadius="50dp" android:topRightRadius="50dp" />
+
+</shape>
